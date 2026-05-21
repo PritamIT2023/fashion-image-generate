@@ -1,0 +1,19 @@
+[
+  {
+    "id": "a9cb1223-805c-44db-8ae8-d275ab560be2",
+    "imageUrl": "/outputs/2026/05/19/garment_output_3b5b1ff1-cfe3-42d2-83c0-990d2d4efbdd.jpg",
+    "metadata": {
+      "garmentInput": "Image (7_1.webp)",
+      "color": "#0B2EE0",
+      "fabricInput": "Text — silk",
+      "imageSize": "768 × 1024",
+      "quality": "High (FLUX)",
+      "prompt": "Create a realistic ecommerce fashion product photo using the provided garment reference image. Apply blue (#0B2EE0) silk fabric texture with premium realistic detailing, studio lighting, white background, ultra realistic clothing photography",
+      "generatedAt": "2026-05-19T18:17:09.772Z",
+      "filename": "garment_output_3b5b1ff1-cfe3-42d2-83c0-990d2d4efbdd.jpg"
+    },
+    "rating": 5,
+    "comment": "",
+    "savedAt": "2026-05-19T18:17:20.226Z"
+  }
+]
